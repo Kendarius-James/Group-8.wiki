@@ -3,3 +3,7 @@ Team Meetings:
 January 31 - Talked about how to split things up amongst ourselves for the first sprint. We created a shared Google sheets document in order to see what else we need to complete in order to get full credit for everything on the first sprint. After doing this, we started updating the readme.md and creating our Wiki pages. We worked together as a group to start completing the SRS document.
 
 February 2 - Worked on the SRS document some more and started working on the user stories. We created a Google Doc that contains the user stories before pushing them our wiki page on here. We decided to have another meeting the following week besides in class and lab time.
+
+February 7 - Talked about what needed to be done in order for the SRS document to be completed. Also talked about what all we had completed in order to get full points from the rubric. Planned a team meeting for February 9th at 10 a.m. Created issues in GitHub in order to know how to move forward in the project. Talked about and added more system features on the SRS document. Reviewed the user stories and talked about potential changes.
+
+February 9 -

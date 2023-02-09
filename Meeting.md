@@ -6,4 +6,4 @@ February 2 - Worked on the SRS document some more and started working on the use
 
 February 7 - Talked about what needed to be done in order for the SRS document to be completed. Also talked about what all we had completed in order to get full points from the rubric. Planned a team meeting for February 9th at 10 a.m. Created issues in GitHub in order to know how to move forward in the project. Talked about and added more system features on the SRS document. Reviewed the user stories and talked about potential changes.
 
-February 9 -
+February 9 - We finished the SRS requirements and decided what issues we need to add for sprint 2. We also worked on the pull requests part of the rubric and decided how meet that requirement. 

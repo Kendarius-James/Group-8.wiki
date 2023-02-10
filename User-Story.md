@@ -86,7 +86,7 @@ High Priority
 
 Medium Risk
 
-Core Feature
+Seller Feature
 
 User Story 7-
 
@@ -144,7 +144,7 @@ High Priority
 
 Low Risk
 
-Core Feature
+Buyer Feature
 
 User Story 11-
 Users with the “User” role will be given the “Add to Cart” option under a listing. If the user chooses the option, a prompt will appear asking “Are you sure you would like to add this to the cart?” They will be able to choose the amount they would like to add.
@@ -185,7 +185,7 @@ High Priority
 
 High Risk
 
-Core Feature
+Buyer Feature
 
 User Story 14-
 Users with items in their cart will have the “Checkout” option. If they choose the option, they will be asked “Are you sure you would like to check out?”
@@ -261,7 +261,7 @@ Low Priority
 
 Low Risk
 
-Core Feature
+Buyer Feature
 
 User Story 18-
 Users will have the option to compare the item they are looking at with another item. They will be able to see the two items side by side. They will be able to see the compared prices, ratings, etc.
@@ -280,7 +280,7 @@ High Priority
 
 High Risk
 
-Core Feature
+Buyer Feature
 
 User Story 19-
 Users will be able to return any item that they have purchased within 14 days of the purchase. They can do this through the "Return Listing" option.
@@ -292,3 +292,72 @@ If the user chooses the "Return Listing" option, a prompt will show asking "Are 
 
 Scenario 2:
 If the user chooses the "Yes" option, they will be brought to the return policy and return screen.
+
+
+
+
+**Report Listing**
+
+Medium Priority
+
+High Risk
+
+Core Feature
+
+User Story 20-
+Users will be able to report any suspicious accounts that may appear on the website. There will be a report button next to the account they would like to report. Any reported accounts will be added to a reported accounts list.
+
+Acceptance Criteria:
+
+Scenario 1: 
+If the user chooses to report an account, a prompt will appear asking for the reason.
+
+Scenario 2: 
+If the user enters a reason and clicks on the report button again, the account will be successfully reported. 
+
+
+
+
+**View Report List**
+
+Medium Priority
+
+Low Risk 
+
+Admin Feature
+
+User Story 21-
+Admins will be able to view a list of reported accounts. There will be an option to do so at the admin main menu. The list will show how many times an account has been reported. There will also be a block option next to the accounts. 
+
+Acceptance Criteria:
+
+Scenario 1: 
+If the admin clicks on the "View Reported Accounts" option, they will be brought to the reported accounts list. 
+
+Scenario 2:
+If the admin clicks on the block account button, a prompt will show asking "Are you sure?" The admin will have the choice of "Yes" or "No."
+
+
+
+
+**Approve/Block Account**
+
+Medium Priority
+
+High Risk
+
+Admin Feature
+
+User Story 22-
+An admin will have the option to view a "New Accounts" list. On the list, the admin can choose whether to approve the new accounts or block them.
+
+Acceptance Criteria:
+
+Scenario 1: 
+If the admin chooses the "New Accounts" option in the admin main menu, they will be brought to the "New Accounts" list.
+
+Scenario 2:
+If the admin chooses the approve button next to the account name, the account will be given permission to continue. 
+
+Scenario 3:
+If the admin chooses the block button, the account will be unable to enter the website.

@@ -1,363 +1,363 @@
-Intro SE User Stories
 
-**User Login**
 
-High Priority
+# Login
 
-High Risk
+* High Priority
 
-Core Feature
+* High Risk
 
-User Story 1-
+* Core Feature
+
+## User Story 1-
 
 Users will be able to create an account and log in to the website.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user tries to log in with an email that does not exist, a yellow warning will appear next to the email box.
 
-Scenario 2: 
+* Scenario 2: 
 If the user uses an existing account to log in, a prompt will appear saying “Login Successful.”
 
-Scenario 3: 
+* Scenario 3: 
 If the password is not 8 characters long upon creation, a yellow warning will appear next to the password box.
 
-Scenario 4: 
+* Scenario 4: 
 If there is an empty box upon creation, a yellow warning will appear next to the password box.
 
-User Story 2-
+## User Story 2-
 
 When the user is creating the account, they will input their email, password, shipping address, and phone number.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 A regular user will only need to enter the basic information required and proceed to the website.
 
-Scenario 2:
+* Scenario 2:
 A seller will need to enter their company name instead of a username and a company description.
 
-User Story 3-
+## User Story 3-
 
 Each account will be assigned a role. These roles are user, seller, or admin.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 The user could choose to be a user or seller. The admin role will be an account that was already registered in the system. 
 
-User Story 4-
+## User Story 4-
 
 The user should be able to recover a forgotten password using their email. Users will be given a “Forgot Password?” option on the login page. 
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user was to choose the “Forgot Password?” option, they will be asked to enter their email.
 
-User Story 5-
+## User Story 5-
 
 The user will be given a “Create Account” option on the login page. They could use this option to create a new account.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user was to choose the “Create Account” option, they would be asked what role their account would be and proceed from there.
 
-User Story 6-
+## User Story 6-
 
 Users will be able to change their account information using the “Change Information” option upon login.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Change Information” option with the “User” role, they will be given three choices: Change Password, Change Phone Number, or Change Shipping Address.
 
-Scenario 2:
+* Scenario 2:
 If the user chooses the “Change Information” option with the “Seller” role, they will be given four choices: Change Password, Change Phone Number, Change Shipping Address, or Change Company Description.
 
 
 
 
-**Create Listing**
+# Create Listing
 
-High Priority
+* High Priority
 
-Medium Risk
+* Medium Risk
 
-Seller Feature
+* Seller Feature
 
-User Story 7-
+## User Story 7-
 
 Users with the “Seller” role will be given a “Create Listing” option. The seller will be prompted to enter a photo, description, quantity, price, category, and visibility of the listing.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user successfully enters all of the options, a prompt will show saying “Listing Successful.”
 
-Scenario 2:
+* Scenario 2:
 If the user unsuccessfully follows the required criteria, a warning appears next to the required criteria.
 
-User Story 8-
+## User Story 8-
 Users with the “Seller” role will be given a “Delete Listing” option. If the user chooses the option, a prompt will appear asking “Are you sure you would like to delete this listing?”
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Yes” option, the listing will be deleted.
 
-Scenario 2:
+* Scenario 2:
  If the user chooses the “No” option, the listing will stay and the user will be brought back to the listing page.
 
-User Story 9-
+## User Story 9-
 Users with the “Seller” role will be given an “Edit Listing” option. There will be six options. They will be “Edit Photo”,” Edit Description”,” Edit Quantity”,” Edit Price”,” Edit Category”, and ”Edit Visibility.” If the user chooses to edit any of the options, they will not be able to leave anything empty.
 
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user tries to leave an empty box, a yellow warning will appear next to the empty box.
 
-Scenario 2: 
+* Scenario 2: 
 If the user successfully edits the listing, a prompt will show saying “Edit Successful.”
 
-User Story 10-
+## User Story 10-
 Users with the “Seller” role will have the “View Listings” option.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the option, they will be able to see all of their listings as well as edit or delete them. 
 
-Scenario 2: 
+* Scenario 2: 
 If any of the listings are out of stock, they will be shown at a lower opacity.
 
 
 
 
-**Add to Cart**
+# Add to Cart
 
 
-High Priority
+* High Priority
 
-Low Risk
+* Low Risk
 
-Buyer Feature
+* Buyer Feature
 
-User Story 11-
+## User Story 11-
 Users with the “User” role will be given the “Add to Cart” option under a listing. If the user chooses the option, a prompt will appear asking “Are you sure you would like to add this to the cart?” They will be able to choose the amount they would like to add.
 
-Acceptance criteria:
+**Acceptance criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Yes” option, the listing will be added to their cart. A prompt will show saying “Successfully Added to Cart.”
 
-Scenario 2:
+* Scenario 2:
 If the user chooses the “No” option, the listing will not be added. A prompt will show saying “Understood.”
 
-User Story 12-
+## User Story 12-
 Users with the “User” role will be given the “View Cart” option. If the user chooses the option, they will be shown every listing that they added to their cart as well as the quantity of each. If the cart is empty, a prompt will show saying “Cart is empty.”
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 Users will be able to see the listings in their cart after choosing the option. 
 
-User Story 13-
+## User Story 13-
 Users with the “User” role will be given the “Remove From Cart” option. They will be given the option to choose the quantity they would like to remove. When they choose the option, a prompt will show asking “Are you sure you would like to remove this from the cart?”
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Yes” option, a prompt will show saying “Removal Successful.”
 
-Scenario 2:
+* Scenario 2:
 If the user chooses the “No” option, a prompt will show saying “Understood.”
 
 
 
 
-**Checkout**
+# Checkout
 
-High Priority
+* High Priority
 
-High Risk
+* High Risk
 
-Buyer Feature
+* Buyer Feature
 
-User Story 14-
+## User Story 14-
 Users with items in their cart will have the “Checkout” option. If they choose the option, they will be asked “Are you sure you would like to check out?”
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Continue Shopping” option, the prompt will disappear and the user will be brought back to the listings page. 
 
-Scenario 2: 
+* Scenario 2: 
 If the user chooses the “Checkout” option, the prompt will disappear and the user will be brought to the checkout page. The checkout page will show the listings in the cart, the quantity of each listing, and the total cost.
 
-User Story 15-
+## User Story 15-
 Upon checking out, users will be asked for their payment information. 
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user inputs an invalid payment method, a warning will show saying “Warning: Invalid Payment Method.”
 
-Scenario 2:
+* Scenario 2:
 If the user inputs a valid payment method, a prompt will show saying “Purchase Successful.”
 
-User Story 16-
+## User Story 16-
 Upon entering the checkout page, users will be given four options. They are “Edit Quantity”,” Delete Item”,” Exit”, and “Checkout.”
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the “Edit Quantity” option, they will be able to edit the quantity of the item in their cart.
 
-Scenario 2:
+* Scenario 2:
 If the user chooses the “Delete Item” option, they will be able to delete the item from the cart after being given a warning. The warning will ask if they are sure.
 
-Scenario 3: 
+* Scenario 3: 
 If the user chooses the “Exit” option, they will be brought back to the shop.
 
-Scenario 4:
+* Scenario 4:
 If the user chooses the “Checkout” option, they will be asked to enter their payment method before checking out the items in the cart.
 
 
 
 
 
-**Search for Item**
+# Search for Item
 
-Medium Priority
+* Medium Priority
 
-Low Risk
+* Low Risk
 
-Core Feature
+* Core Feature
 
-User Story 17-
+## User Story 17-
 Upon logging in, the user will be able to use the "Search" option to search for any specific listings they may be looking for. They will be able to search by name or category. After the search is complete, an option to sort items will show.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user searches for something that does not exist, a prompt will say, "This item does not exist."
 
-Scenario 2: 
+* Scenario 2: 
 If the search exists, all of the listings matching the search will show.
 
-Scenario 3:
+* Scenario 3:
 If the user chooses the "Sort" option after searching, a prompt will show. The options on the prompt will be sorted by price, date posted, rating, etc.
 
 
 
 
-**Compare Item**
+# Compare Item
 
-Low Priority
+* Low Priority
 
-Low Risk
+* Low Risk
 
-Buyer Feature
+* Buyer Feature
 
-User Story 18-
+## User Story 18-
 Users will have the option to compare the item they are looking at with another item. They will be able to see the two items side by side. They will be able to see the compared prices, ratings, etc.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the "Compare" option, the "Search" option will appear. 
 
 
 
 
-**Return**
+# Return
 
-High Priority
+* High Priority
 
-High Risk
+* High Risk
 
-Buyer Feature
+* Buyer Feature
 
-User Story 19-
+## User Story 19-
 Users will be able to return any item that they have purchased within 14 days of the purchase. They can do this through the "Return Listing" option.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1:
+* Scenario 1:
 If the user chooses the "Return Listing" option, a prompt will show asking "Are you sure?" with the options "Yes" and "No."
 
-Scenario 2:
+* Scenario 2:
 If the user chooses the "Yes" option, they will be brought to the return policy and return screen.
 
 
 
 
-**Report Listing**
+# Report Listing
 
-Medium Priority
+* Medium Priority
 
-High Risk
+* High Risk
 
-Core Feature
+* Core Feature
 
-User Story 20-
+## User Story 20-
 Users will be able to report any suspicious accounts that may appear on the website. There will be a report button next to the account they would like to report. Any reported accounts will be added to a reported accounts list.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1: 
+* Scenario 1: 
 If the user chooses to report an account, a prompt will appear asking for the reason.
 
-Scenario 2: 
+* Scenario 2: 
 If the user enters a reason and clicks on the report button again, the account will be successfully reported. 
 
 
 
 
-**View Report List**
+# View Report List
 
-Medium Priority
+* Medium Priority
 
-Low Risk 
+* Low Risk 
 
-Admin Feature
+* Admin Feature
 
-User Story 21-
+## User Story 21-
 Admins will be able to view a list of reported accounts. There will be an option to do so at the admin main menu. The list will show how many times an account has been reported. There will also be a block option next to the accounts. 
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1: 
+* Scenario 1: 
 If the admin clicks on the "View Reported Accounts" option, they will be brought to the reported accounts list. 
 
-Scenario 2:
+* Scenario 2:
 If the admin clicks on the block account button, a prompt will show asking "Are you sure?" The admin will have the choice of "Yes" or "No."
 
 
 
 
-**Approve/Block Account**
+# Approve/Block Account
 
-Medium Priority
+* Medium Priority
 
-High Risk
+* High Risk
 
-Admin Feature
+* Admin Feature
 
-User Story 22-
+## User Story 22-
 An admin will have the option to view a "New Accounts" list. On the list, the admin can choose whether to approve the new accounts or block them.
 
-Acceptance Criteria:
+**Acceptance Criteria:**
 
-Scenario 1: 
+* Scenario 1: 
 If the admin chooses the "New Accounts" option in the admin main menu, they will be brought to the "New Accounts" list.
 
-Scenario 2:
+* Scenario 2:
 If the admin chooses the approve button next to the account name, the account will be given permission to continue. 
 
-Scenario 3:
+* Scenario 3:
 If the admin chooses the block button, the account will be unable to enter the website.

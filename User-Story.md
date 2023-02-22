@@ -26,6 +26,8 @@ If the password is not 8 characters long upon creation, a yellow warning will ap
 * Scenario 4: 
 If there is an empty box upon creation, a yellow warning will appear next to the password box.
 
+**Task Breakdown**
+
 ## User Story 2-
 
 When the user is creating the account, they will input their email, password, shipping address, and phone number.

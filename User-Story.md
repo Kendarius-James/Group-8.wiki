@@ -32,7 +32,7 @@ Create frontend for login page.
 Create a function that traverses the database to check for correct/existing credentials. 
 
 * Task 3:
-
+Create an output function that outputs the error prompts for incorrect/nonexistent credentials and successful prompts for correct/existing credentials.
 
 ## User Story 2-
 
@@ -58,10 +58,10 @@ If there is an empty box upon creation, a yellow warning will appear next to the
 Create frontend for account creation. 
 
 * Task 2: 
-Create backend for account creation. 
+Create function that makes and stores user info into a database according to the role that they have selected. 
 
 * Task 3:
-Create database to store user account data for future use. 
+Create output function to output error and success messages to the user. Make sure the error and success messages pertain to the role that they have chosen. 
 
 ## User Story 3-
 
@@ -72,6 +72,16 @@ Each account will be assigned a role. These roles are user, seller, or admin.
 * Scenario 1:
 The user could choose to be a user or seller. The admin role will be an account that was already registered in the system. 
 
+**Task Breakdown**
+
+* Task 1:
+The options to choose role will be in the create account page. 
+
+* Task 2:
+Create a function that traverses the database and determines whether the account qualifies as an admin account. 
+
+* Task 3: 
+Create a 
 ## User Story 4-
 
 The user should be able to recover a forgotten password using their email. Users will be given a “Forgot Password?” option on the login page. 
@@ -80,6 +90,26 @@ The user should be able to recover a forgotten password using their email. Users
 
 * Scenario 1:
 If the user was to choose the “Forgot Password?” option, they will be asked to enter their email.
+
+* Scenario 2: 
+If the user enters an invalid email, an error prompt will appear. 
+
+* Scenario 3:
+If the user enters a valid email, a link to recover password will be sent to their email and they will be shown the prompt "An email has been sent."
+
+**Task Breakdown**
+
+* Task 1:
+Create frontend for the "Forgot Password?" page. 
+
+* Task 2:
+Have the function check for existing account information in the database. 
+
+* Task 3:
+Create an output function to output error or success messages to the user. 
+
+* Task 4:
+Create a function to send a "Recover Password" email to the user. 
 
 ## User Story 5-
 

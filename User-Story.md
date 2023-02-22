@@ -10,7 +10,7 @@
 
 ## User Story 1-
 
-Users will be able to create an account and log in to the website.
+Users will be able to log in to the website.
 
 **Acceptance criteria:**
 
@@ -18,15 +18,18 @@ Users will be able to create an account and log in to the website.
 If the user tries to log in with an email that does not exist, a yellow warning will appear next to the email box.
 
 * Scenario 2: 
-If the user uses an existing account to log in, a prompt will appear saying “Login Successful.”
+If the user uses the correct credentials to log in, a prompt will appear saying “Login Successful.”
 
-* Scenario 3: 
-If the password is not 8 characters long upon creation, a yellow warning will appear next to the password box.
-
-* Scenario 4: 
-If there is an empty box upon creation, a yellow warning will appear next to the password box.
+* Scenario 3:
+If the user enters an incorrect password, a prompt will show saying "The password does not match with the account. Please try again."
 
 **Task Breakdown**
+
+* Task 1: 
+Create frontend for login page. 
+
+* Task 2:
+Create backend for login page. 
 
 ## User Story 2-
 
@@ -39,6 +42,23 @@ A regular user will only need to enter the basic information required and procee
 
 * Scenario 2:
 A seller will need to enter their company name instead of a username and a company description.
+
+* Scenario 3: 
+If the password is not 8 characters long upon creation, a yellow warning will appear next to the password box.
+
+* Scenario 4: 
+If there is an empty box upon creation, a yellow warning will appear next to the password box.
+
+**Task Breakdown**
+
+* Task 1:
+Create frontend for account creation. 
+
+* Task 2: 
+Create backend for account creation. 
+
+* Task 3:
+Create database to store user account data for future use. 
 
 ## User Story 3-
 

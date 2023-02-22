@@ -256,7 +256,9 @@ If the user chooses the “Yes” option, a prompt will show saying “Removal S
 * Scenario 2:
 If the user chooses the “No” option, a prompt will show saying “Understood.”
 
-
+**Task Breakdown**
+* Task 1: create function to search cart database for item to be removed and remove
+* Task 2: create interactive frontend UI for removal
 
 
 # Checkout
@@ -278,6 +280,10 @@ If the user chooses the “Continue Shopping” option, the prompt will disappea
 * Scenario 2: 
 If the user chooses the “Checkout” option, the prompt will disappear and the user will be brought to the checkout page. The checkout page will show the listings in the cart, the quantity of each listing, and the total cost.
 
+**Task Breakdown**
+* Task 1: Backend for checking out
+* Task 2: Frontend for continue shopping and checkout option
+
 ## User Story 15-
 Upon checking out, users will be asked for their payment information. 
 
@@ -288,6 +294,10 @@ If the user inputs an invalid payment method, a warning will show saying “Warn
 
 * Scenario 2:
 If the user inputs a valid payment method, a prompt will show saying “Purchase Successful.”
+
+**Task Breakdown**
+* Task 1: Backend for secure payment processing using django library
+* Task 2: Payment processing will indicate if payment is valid with Django library
 
 ## User Story 16-
 Upon entering the checkout page, users will be given four options. They are “Edit Quantity”,” Delete Item”,” Exit”, and “Checkout.”
@@ -306,7 +316,10 @@ If the user chooses the “Exit” option, they will be brought back to the shop
 * Scenario 4:
 If the user chooses the “Checkout” option, they will be asked to enter their payment method before checking out the items in the cart.
 
-
+**Task Breakdown**
+* Task 1: Edit quantity option will edit amount of an item stored in cart database
+* Task 2: Delete item will remove the item from the cart database by calling removeItem()
+* Task 3: Frontend for UI
 
 
 
@@ -333,7 +346,9 @@ If the search exists, all of the listings matching the search will show.
 If the user chooses the "Sort" option after searching, a prompt will show. The options on the prompt will be sorted by price, date posted, rating, etc.
 
 
-
+**Task Breakdown**
+* Task 1: Create search function to search through items by category and similar name
+* Task 2: Create sort function to sort elements by price, rating, high to low.
 
 # Compare Item
 

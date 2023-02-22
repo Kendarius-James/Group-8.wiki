@@ -1,5 +1,4 @@
 
-
 # Login
 
 * High Priority
@@ -26,7 +25,7 @@ If the user enters an incorrect password, a prompt will show saying "The passwor
 **Task Breakdown**
 
 * Task 1: 
-Create frontend for login page. 
+Create a frontend for the login page. 
 
 * Task 2:
 Create a function that traverses the database to check for correct/existing credentials. 
@@ -58,10 +57,10 @@ If there is an empty box upon creation, a yellow warning will appear next to the
 Create frontend for account creation. 
 
 * Task 2: 
-Create function that makes and stores user info into a database according to the role that they have selected. 
+Create a function that makes and stores user info into a database according to the role that they have selected. 
 
 * Task 3:
-Create output function to output error and success messages to the user. Make sure the error and success messages pertain to the role that they have chosen. 
+Create an output function to output error and success messages to the user. Make sure the error and success messages pertain to the role that they have chosen. 
 
 ## User Story 3-
 
@@ -75,13 +74,14 @@ The user could choose to be a user or seller. The admin role will be an account 
 **Task Breakdown**
 
 * Task 1:
-The options to choose role will be in the create account page. 
+The options to choose a role will be in the create account frontend page. 
 
 * Task 2:
 Create a function that traverses the database and determines whether the account qualifies as an admin account. 
 
 * Task 3: 
-Create a 
+Create an output function to output the options pertaining to the chosen roles. 
+
 ## User Story 4-
 
 The user should be able to recover a forgotten password using their email. Users will be given a “Forgot Password?” option on the login page. 
@@ -120,6 +120,17 @@ The user will be given a “Create Account” option on the login page. They cou
 * Scenario 1:
 If the user was to choose the “Create Account” option, they would be asked what role their account would be and proceed from there.
 
+**Task Breakdown**
+
+* Task 1:
+Make sure the role select menu appears during the account creation process. 
+
+* Task 2: 
+Make sure the “Create Account” option appears on the login page. 
+
+* Task 3:
+Create a function that outputs the create account process when selected and inputs the account information into the database. 
+
 ## User Story 6-
 
 Users will be able to change their account information using the “Change Information” option upon login.
@@ -131,6 +142,20 @@ If the user chooses the “Change Information” option with the “User” role
 
 * Scenario 2:
 If the user chooses the “Change Information” option with the “Seller” role, they will be given four choices: Change Password, Change Phone Number, Change Shipping Address, or Change Company Description.
+
+**Task Breakdown**
+
+* Task 1:
+Create a frontend for the page upon login. 
+
+* Task 2:
+Make a changeInfo() function to output the options for the users upon entering. 
+
+* Task 3:
+Make sure the function has error prompts in the case that an invalid credential has been entered. 
+
+* Task 4: 
+Make sure the function also has success prompts upon entering valid credentials. 
 
 
 

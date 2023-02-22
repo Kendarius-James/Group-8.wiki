@@ -29,7 +29,7 @@ If the user enters an incorrect password, a prompt will show saying "The passwor
 Create frontend for login page. 
 
 * Task 2:
-Have a function traverse the database to check for correct/existing credentials. 
+Create a function that traverses the database to check for correct/existing credentials. 
 
 * Task 3:
 

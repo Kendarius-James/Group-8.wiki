@@ -11,3 +11,5 @@ February 9 - We finished the SRS requirements and decided what issues we need to
 February 14 - Went over the Sprint 2 document and assigned the tasks to the individual team members. Planned how we wanted to execute each item on the rubric and made issues on GitHub for how each task was assigned to each member. We reviewed the files on canvas on how to accurately do each of the requirements modeling aspects.
 
 February 21 - Checked in on each team member's assigned diagrams. Received UML resources on the pages section in Canvas. Reviewed how to do the task breakdowns with the instructor. Assigned each member individual user stories to create task breakdowns on. Created new issues for each member.  
+
+February 23 - Assigned new issues with deadlines to each team member. Worked on UML diagrams and talked to the instructor about the diagrams that needed to be done. Each member was assigned two diagrams to finish. 

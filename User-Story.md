@@ -366,7 +366,10 @@ Users will have the option to compare the item they are looking at with another 
 * Scenario 1:
 If the user chooses the "Compare" option, the "Search" option will appear. 
 
-
+**Task Breakdown**
+*Task 1: Create two text inputs for searching listings.
+*Task 2: Using the data from the input fields, search the database and compare the two specified listings.
+*Task 3: Display the data from the database in table form on the website.
 
 
 # Return
@@ -388,7 +391,10 @@ If the user chooses the "Return Listing" option, a prompt will show asking "Are 
 * Scenario 2:
 If the user chooses the "Yes" option, they will be brought to the return policy and return screen.
 
-
+**Task Breakdown**
+*Task 1: Create page for return listing in the order page.
+*Task 2: Create popup when the user click return listing on the order page, that have the options "Yes" and "No."
+*Task 3: Create status page under return listing page in the order page.
 
 
 # Report Listing
@@ -410,7 +416,10 @@ If the user chooses to report an account, a prompt will appear asking for the re
 * Scenario 2: 
 If the user enters a reason and clicks on the report button again, the account will be successfully reported. 
 
-
+**Task Breakdown**
+*Task 1: In the account page, create a report button for buyer accounts and seller accounts.
+*Task 2: Make a popup page, where the user input the reason why they are reporting the account.
+*Task 3: Add the account to the list of reported accounts
 
 
 # View Report List
@@ -432,8 +441,11 @@ If the admin clicks on the "View Reported Accounts" option, they will be brought
 * Scenario 2:
 If the admin clicks on the block account button, a prompt will show asking "Are you sure?" The admin will have the choice of "Yes" or "No."
 
-
-
+**Task Breakdown**
+*Task 1: Create a page for the list of reported accounts.
+*Task 2: Create buttons to block and remove report from account.
+*Task 3: Create a popup with the phrase "Are you sure?" with a choice of "Yes" or "No."
+*Task 4: Create a list of blocked accounts in the admin menu.
 
 # Approve/Block Account
 
@@ -456,3 +468,8 @@ If the admin chooses the approve button next to the account name, the account wi
 
 * Scenario 3:
 If the admin chooses the block button, the account will be unable to enter the website.
+
+**Task Breakdown**
+*Task 1: Create a "New Accounts" page in the admin main menu.
+*Task 2: Create buttons for approve and block for the accounts.
+*Task 3: Notify the account if it was approved or blocked.

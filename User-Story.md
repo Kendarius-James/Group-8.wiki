@@ -180,6 +180,16 @@ If the user successfully enters all of the options, a prompt will show saying �
 * Scenario 2:
 If the user unsuccessfully follows the required criteria, a warning appears next to the required criteria.
 
+**Task Breakdown**
+
+* Task 1: Create backend for verifying that user is a seller role. 
+
+* Task 2: Create a function that asks for and stores all of product descriptions needed. 
+
+* Task 3: Create an output function to output error and success messages to the seller. Make sure the error message shows if all the data is not entered and a success message shows if the posting is successful.
+
+* Task 4: Create frontend for create listing button creation. 
+
 ## User Story 8-
 Users with the “Seller” role will be given a “Delete Listing” option. If the user chooses the option, a prompt will appear asking “Are you sure you would like to delete this listing?”
 
@@ -190,6 +200,14 @@ If the user chooses the “Yes” option, the listing will be deleted.
 
 * Scenario 2:
  If the user chooses the “No” option, the listing will stay and the user will be brought back to the listing page.
+
+**Task Breakdown**
+
+* Task 1: Create frontend for delete listing button creation. 
+
+* Task 2: Create an output function to verify if seller wants to delete listing. Have a function and output message corresponding to the seller’s option.
+
+* Task 3: Create backend for verifying that listing exists.
 
 ## User Story 9-
 Users with the “Seller” role will be given an “Edit Listing” option. There will be six options. They will be “Edit Photo”,” Edit Description”,” Edit Quantity”,” Edit Price”,” Edit Category”, and ”Edit Visibility.” If the user chooses to edit any of the options, they will not be able to leave anything empty.
@@ -203,6 +221,20 @@ If the user tries to leave an empty box, a yellow warning will appear next to th
 * Scenario 2: 
 If the user successfully edits the listing, a prompt will show saying “Edit Successful.”
 
+**Task Breakdown**
+
+* Task 1: Create frontend for edit listing button creation. 
+
+* Task 2: Create an output function to verify if seller wants to delete listing. Have a function and output message corresponding to the seller’s option.
+
+* Task 3: Create backend for verifying that listing exists.
+
+* Task 4: Create a function to output a list of options the seller can choose from
+
+* Task 5: Create frontend for all 6 options the seller has to edit. 
+
+* Task 6: Create an output function to verify the seller has filled out all the boxes; output an error message if they haven’t.
+
 ## User Story 10-
 Users with the “Seller” role will have the “View Listings” option.
 
@@ -214,6 +246,15 @@ If the user chooses the option, they will be able to see all of their listings a
 * Scenario 2: 
 If any of the listings are out of stock, they will be shown at a lower opacity.
 
+**Task Breakdown**
+
+* Task 1: Create frontend for view listings button creation. 
+
+* Task 2: Create an output function to show the current listings the seller has. 
+
+* Task 3: Create a backend for verifying that the user is a seller.
+
+* Task 4: Create a function to keep track of how many items are in stock.
 
 
 
@@ -237,6 +278,12 @@ If the user chooses the “Yes” option, the listing will be added to their car
 * Scenario 2:
 If the user chooses the “No” option, the listing will not be added. A prompt will show saying “Understood.”
 
+**Task Breakdown**
+
+* Task 1: Create frontend for add to cart button creation. 
+
+* Task 2: Create an output function to verify if buyer wants to add listing to their cart and how many of that item to their cart.
+
 ## User Story 12-
 Users with the “User” role will be given the “View Cart” option. If the user chooses the option, they will be shown every listing that they added to their cart as well as the quantity of each. If the cart is empty, a prompt will show saying “Cart is empty.”
 
@@ -244,6 +291,12 @@ Users with the “User” role will be given the “View Cart” option. If the 
 
 * Scenario 1:
 Users will be able to see the listings in their cart after choosing the option. 
+
+**Task Breakdown**
+
+* Task 1: Create frontend for view cart button creation. 
+
+* Task 2: Create a function to show the users the items in their cart; will show an error message if the cart is empty.
 
 ## User Story 13-
 Users with the “User” role will be given the “Remove From Cart” option. They will be given the option to choose the quantity they would like to remove. When they choose the option, a prompt will show asking “Are you sure you would like to remove this from the cart?”

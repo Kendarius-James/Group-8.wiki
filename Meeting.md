@@ -13,3 +13,5 @@ February 14 - Went over the Sprint 2 document and assigned the tasks to the indi
 February 21 - Checked in on each team member's assigned diagrams. Received UML resources on the pages section in Canvas. Reviewed how to do the task breakdowns with the instructor. Assigned each member individual user stories to create task breakdowns on. Created new issues for each member.  
 
 February 23 - Assigned new issues with deadlines to each team member. Worked on UML diagrams and talked to the instructor about the diagrams that needed to be done. Each member was assigned two diagrams to finish. 
+
+February 28 - Worked on diagrams and verified the format with the lab instructor. Agreed to have them completed by the next meeting we have and discussed the best way to do so. Also decided to split up the diagram work a little more due to the large quantity of graphs needed to be done. Talked about how we wanted to push the diagrams to the GitHub.

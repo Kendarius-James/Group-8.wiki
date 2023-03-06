@@ -8,13 +8,15 @@
 * Core Feature
 
 ## User Story 1-
-
-Users will be able to log in to the website.
+Users will be able to log in to the website.  
+  
+**Precondition**
+- Users will be able to browse website before clicking login  
 
 **Acceptance criteria:**
 
 * Scenario 1:
-If the user tries to log in with an email that does not exist, a yellow warning will appear next to the email box.
+If the user tries to log in with an invalid email or password, a message will display saying "Your email or password is incorrect".
 
 * Scenario 2: 
 If the user uses the correct credentials to log in, a prompt will appear saying “Login Successful.”
@@ -22,10 +24,13 @@ If the user uses the correct credentials to log in, a prompt will appear saying 
 * Scenario 3:
 If the user enters an incorrect password, a prompt will show saying "The password does not match with the account. Please try again."
 
+* Scenario 4: 
+If the user does not have an account they can select "create account" from the login page
+
 **Task Breakdown**
 
 * Task 1: 
-Create a frontend for the login page. 
+Create a frontend for the login page and create account button
 
 * Task 2:
 Create a function that traverses the database to check for correct/existing credentials. 
@@ -51,6 +56,9 @@ If the password is not 8 characters long upon creation, a yellow warning will ap
 * Scenario 4: 
 If there is an empty box upon creation, a yellow warning will appear next to the password box.
 
+* Scenario 5:
+User will be able to choose between creating a buyer or seller account, admin role will be an account that was already registered in the system.
+
 **Task Breakdown**
 
 * Task 1:
@@ -63,26 +71,6 @@ Create a function that makes and stores user info into a database according to t
 Create an output function to output error and success messages to the user. Make sure the error and success messages pertain to the role that they have chosen. 
 
 ## User Story 3-
-
-Each account will be assigned a role. These roles are user, seller, or admin.
-
-**Acceptance criteria:**
-
-* Scenario 1:
-The user could choose to be a user or seller. The admin role will be an account that was already registered in the system. 
-
-**Task Breakdown**
-
-* Task 1:
-The options to choose a role will be in the create account frontend page. 
-
-* Task 2:
-Create a function that traverses the database and determines whether the account qualifies as an admin account. 
-
-* Task 3: 
-Create an output function to output the options pertaining to the chosen roles. 
-
-## User Story 4-
 
 The user should be able to recover a forgotten password using their email. Users will be given a “Forgot Password?” option on the login page. 
 
@@ -111,27 +99,7 @@ Create an output function to output error or success messages to the user.
 * Task 4:
 Create a function to send a "Recover Password" email to the user. 
 
-## User Story 5-
-
-The user will be given a “Create Account” option on the login page. They could use this option to create a new account.
-
-**Acceptance criteria:**
-
-* Scenario 1:
-If the user was to choose the “Create Account” option, they would be asked what role their account would be and proceed from there.
-
-**Task Breakdown**
-
-* Task 1:
-Make sure the role select menu appears during the account creation process. 
-
-* Task 2: 
-Make sure the “Create Account” option appears on the login page. 
-
-* Task 3:
-Create a function that outputs the create account process when selected and inputs the account information into the database. 
-
-## User Story 6-
+## User Story 4-
 
 Users will be able to change their account information using the “Change Information” option upon login.
 
@@ -168,7 +136,7 @@ Make sure the function also has success prompts upon entering valid credentials.
 
 * Seller Feature
 
-## User Story 7-
+## User Story 5-
 
 Users with the “Seller” role will be given a “Create Listing” option. The seller will be prompted to enter a photo, description, quantity, price, category, and visibility of the listing.
 
@@ -190,7 +158,7 @@ If the user unsuccessfully follows the required criteria, a warning appears next
 
 * Task 4: Create frontend for create listing button creation. 
 
-## User Story 8-
+## User Story 6-
 Users with the “Seller” role will be given a “Delete Listing” option. If the user chooses the option, a prompt will appear asking “Are you sure you would like to delete this listing?”
 
 **Acceptance criteria:**
@@ -209,7 +177,7 @@ If the user chooses the “Yes” option, the listing will be deleted.
 
 * Task 3: Create backend for verifying that listing exists.
 
-## User Story 9-
+## User Story 7-
 Users with the “Seller” role will be given an “Edit Listing” option. There will be six options. They will be “Edit Photo”,” Edit Description”,” Edit Quantity”,” Edit Price”,” Edit Category”, and ”Edit Visibility.” If the user chooses to edit any of the options, they will not be able to leave anything empty.
 
 
@@ -235,7 +203,7 @@ If the user successfully edits the listing, a prompt will show saying “Edit Su
 
 * Task 6: Create an output function to verify the seller has filled out all the boxes; output an error message if they haven’t.
 
-## User Story 10-
+## User Story 8-
 Users with the “Seller” role will have the “View Listings” option.
 
 **Acceptance criteria:**
@@ -267,7 +235,7 @@ If any of the listings are out of stock, they will be shown at a lower opacity.
 
 * Buyer Feature
 
-## User Story 11-
+## User Story 9-
 Users with the “User” role will be given the “Add to Cart” option under a listing. If the user chooses the option, a prompt will appear asking “Are you sure you would like to add this to the cart?” They will be able to choose the amount they would like to add.
 
 **Acceptance criteria:**
@@ -284,7 +252,7 @@ If the user chooses the “No” option, the listing will not be added. A prompt
 
 * Task 2: Create an output function to verify if buyer wants to add listing to their cart and how many of that item to their cart.
 
-## User Story 12-
+## User Story 10-
 Users with the “User” role will be given the “View Cart” option. If the user chooses the option, they will be shown every listing that they added to their cart as well as the quantity of each. If the cart is empty, a prompt will show saying “Cart is empty.”
 
 **Acceptance Criteria:**
@@ -298,7 +266,7 @@ Users will be able to see the listings in their cart after choosing the option.
 
 * Task 2: Create a function to show the users the items in their cart; will show an error message if the cart is empty.
 
-## User Story 13-
+## User Story 11-
 Users with the “User” role will be given the “Remove From Cart” option. They will be given the option to choose the quantity they would like to remove. When they choose the option, a prompt will show asking “Are you sure you would like to remove this from the cart?”
 
 **Acceptance Criteria:**
@@ -322,7 +290,7 @@ If the user chooses the “No” option, a prompt will show saying “Understood
 
 * Buyer Feature
 
-## User Story 14-
+## User Story 12-
 Users with items in their cart will have the “Checkout” option. If they choose the option, they will be asked “Are you sure you would like to check out?”
 
 **Acceptance Criteria:**
@@ -337,7 +305,7 @@ If the user chooses the “Checkout” option, the prompt will disappear and the
 * Task 1: Backend for checking out
 * Task 2: Frontend for continue shopping and checkout option
 
-## User Story 15-
+## User Story 13-
 Upon checking out, users will be asked for their payment information. 
 
 **Acceptance Criteria:**
@@ -352,7 +320,7 @@ If the user inputs a valid payment method, a prompt will show saying “Purchase
 * Task 1: Backend for secure payment processing using django library
 * Task 2: Payment processing will indicate if payment is valid with Django library
 
-## User Story 16-
+## User Story 14-
 Upon entering the checkout page, users will be given four options. They are “Edit Quantity”,” Delete Item”,” Exit”, and “Checkout.”
 
 **Acceptance Criteria:**
@@ -384,7 +352,7 @@ If the user chooses the “Checkout” option, they will be asked to enter their
 
 * Core Feature
 
-## User Story 17-
+## User Story 15-
 Upon logging in, the user will be able to use the "Search" option to search for any specific listings they may be looking for. They will be able to search by name or category. After the search is complete, an option to sort items will show.
 
 **Acceptance Criteria:**
@@ -411,7 +379,7 @@ If the user chooses the "Sort" option after searching, a prompt will show. The o
 
 * Buyer Feature
 
-## User Story 18-
+## User Story 16-
 Users will have the option to compare the item they are looking at with another item. They will be able to see the two items side by side. They will be able to see the compared prices, ratings, etc.
 
 **Acceptance Criteria:**
@@ -433,7 +401,7 @@ If the user chooses the "Compare" option, the "Search" option will appear.
 
 * Buyer Feature
 
-## User Story 19-
+## User Story 17-
 Users will be able to return any item that they have purchased within 14 days of the purchase. They can do this through the "Return Listing" option.
 
 **Acceptance Criteria:**
@@ -458,7 +426,7 @@ If the user chooses the "Yes" option, they will be brought to the return policy 
 
 * Core Feature
 
-## User Story 20-
+## User Story 18-
 Users will be able to report any suspicious accounts that may appear on the website. There will be a report button next to the account they would like to report. Any reported accounts will be added to a reported accounts list.
 
 **Acceptance Criteria:**
@@ -483,7 +451,7 @@ If the user enters a reason and clicks on the report button again, the account w
 
 * Admin Feature
 
-## User Story 21-
+## User Story 19-
 Admins will be able to view a list of reported accounts. There will be an option to do so at the admin main menu. The list will show how many times an account has been reported. There will also be a block option next to the accounts. 
 
 **Acceptance Criteria:**
@@ -508,7 +476,7 @@ If the admin clicks on the block account button, a prompt will show asking "Are 
 
 * Admin Feature
 
-## User Story 22-
+## User Story 20-
 An admin will have the option to view a "New Accounts" list. On the list, the admin can choose whether to approve the new accounts or block them.
 
 **Acceptance Criteria:**

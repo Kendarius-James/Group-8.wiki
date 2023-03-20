@@ -15,3 +15,7 @@ February 21 - Checked in on each team member's assigned diagrams. Received UML r
 February 23 - Assigned new issues with deadlines to each team member. Worked on UML diagrams and talked to the instructor about the diagrams that needed to be done. Each member was assigned two diagrams to finish. 
 
 February 28 - Worked on diagrams and verified the format with the lab instructor. Agreed to have them completed by the next meeting we have and discussed the best way to do so. Also decided to split up the diagram work a little more due to the large quantity of graphs needed to be done. Talked about how we wanted to push the diagrams to the GitHub.
+
+March 10 - Compared progress on our UML diagrams and had our progress inspected by the professor. Discussed a modification to the current user stories resulting in combining some together.
+
+March 20 - Worked on formatting the UML diagrams onto the wiki page. Finalized all UML diagrams and also discussed issues for sprint 3, deciding how the features will be divided among group members.

@@ -1,1 +1,1 @@
-[Activity Diagrams](Group-8/Diagrams/"UML Activity Diagrams")
+[Activity Diagrams](Diagrams/"UML Activity Diagrams")

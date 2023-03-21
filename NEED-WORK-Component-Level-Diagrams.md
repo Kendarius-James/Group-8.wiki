@@ -1,3 +1,3 @@
-![Application Components drawio](https://user-images.githubusercontent.com/91854905/226488147-2a8a7f9d-a976-4aa6-ac94-22fd9ae3ad75.png)
+![Application Components drawio](https://raw.githubusercontent.com/Kendarius-James/Group-8/main/Diagrams/UML%20Component%20Level%20Diagrams/Application%20Components.drawio.png)
 ![Data Component Diagram drawio](https://user-images.githubusercontent.com/91854905/226488149-f405cd74-ceec-4368-8034-4b8a8476f758.png)
-![Presentation component level drawio](https://user-images.githubusercontent.com/91854905/226488150-fe6ad5a5-9261-4c24-a7f8-bc8101e34fa2.png)
+![Presentation component level](https://raw.githubusercontent.com/Kendarius-James/Group-8/main/Diagrams/UML%20Component%20Level%20Diagrams/Presentation%20component%20level.drawio.png)

@@ -9,9 +9,10 @@
 ![9_add-to-cart](https://user-images.githubusercontent.com/91854905/226474995-bb13fe07-31ad-47d9-b758-e66398f385a3.png)
 ![10_view-cart](https://user-images.githubusercontent.com/91854905/226474996-517a5e0f-2b1a-4e15-80e3-460bb1004625.png)
 ![State Diagram drawio](https://user-images.githubusercontent.com/91854905/226474997-c5d281e3-01d1-480a-a05d-1cd06151f77f.png)
-![State Diagrams - Checkout](https://user-images.githubusercontent.com/118379402/226479589-43d39da8-7f72-4925-9b44-60945a6d8b65.png)
-![State Diagrams - RemoveCart](https://user-images.githubusercontent.com/118379402/226479596-fc54d8e1-41f2-49f0-8f64-62197852253a.png)
-![State Diagrams - Payment info](https://user-images.githubusercontent.com/118379402/226479601-12ffb3c4-f424-421f-b6e7-ce45873874d3.png)
-![State Diagrams - Checkout Options](https://user-images.githubusercontent.com/118379402/226479614-7be9d0d0-8b71-4aab-87dd-a8c6b933074a.png)
+![State Diagrams - RemoveCart (1)](https://user-images.githubusercontent.com/118379402/226517838-395efabe-0c3c-4159-9567-4edef0ca4675.png)
+![State Diagrams - Payment info (1)](https://user-images.githubusercontent.com/118379402/226517901-f13542f2-b70e-4282-ae68-e6834f778014.png)
+![State Diagrams - Checkout (1)](https://user-images.githubusercontent.com/118379402/226517909-70f189c4-c56d-4c37-9bdf-40f0b0cd638c.png)
+
+![State Diagrams - Checkout Options (1)](https://user-images.githubusercontent.com/118379402/226517920-9bcf64bb-3085-4f8c-9000-00b04257fa5a.png)
 
 

@@ -20,4 +20,6 @@ March 10 - Compared progress on our UML diagrams and had our progress inspected 
 
 March 20 - Worked on formatting the UML diagrams onto the wiki page. Finalized all UML diagrams and also discussed issues for sprint 3, deciding how the features will be divided among group members.
 
+March 26 - Discussed website templates for the start of our website. Reviewed required implementations and documentation for feature implementations.
+
 March 28 - Started working on the bugs in the code for our website. Established that the create account page works and successfully creates an account. Talked about what needs to be done next in terms of making most of our requirements work in order to complete sprint 3 in appropriate timing.

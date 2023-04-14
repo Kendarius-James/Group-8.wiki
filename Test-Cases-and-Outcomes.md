@@ -1,8 +1,7 @@
 # **Account Tests**
 
 Found 5 test(s).
-Creating test database for alias 'default'...
-System check identified no issues (0 silenced).
+
 .....
 ----------------------------------------------------------------------
 Ran 5 tests in 0.059s
@@ -15,8 +14,7 @@ Destroying test database for alias 'default'...
 # **Cart Tests**
 
 Found 5 test(s).
-Creating test database for alias 'default'...
-System check identified no issues (0 silenced).
+
 .....
 ----------------------------------------------------------------------
 Ran 5 tests in 0.028s
@@ -34,8 +32,7 @@ Destroying test database for alias 'default'...
 # **Seller Tests**
 
 Found 2 test(s).
-Creating test database for alias 'default'...
-System check identified no issues (0 silenced).
+
 ..
 ----------------------------------------------------------------------
 Ran 2 tests in 6.424s

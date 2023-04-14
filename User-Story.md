@@ -101,12 +101,12 @@ Create a function to send a "Recover Password" email to the user.
 
 ## User Story 4-
 
-Users will be able to change their account information using the “Change Information” option upon login.
+Users will be able to change their account information using the “Update Profile” option upon login.
 
 **Acceptance criteria:**
 
 * Scenario 1:
-If the user chooses the “Change Information” option with the “User” role, they will be given three choices: Change Password, Change Phone Number, or Change Shipping Address.
+If the user chooses the “Update Profile” option with the “User” role, they will be given four choices: Change First Name, Change Last Name, Change Phone Number, or Change Shipping Address.
 
 * Scenario 2:
 If the user chooses the “Change Information” option with the “Seller” role, they will be given four choices: Change Password, Change Phone Number, Change Shipping Address, or Change Company Description.

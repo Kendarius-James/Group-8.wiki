@@ -24,4 +24,12 @@ March 26 - Discussed website templates for the start of our website. Reviewed re
 
 March 28 - Started working on the bugs in the code for our website. Established that the create account page works and successfully creates an account. Talked about what needs to be done next in terms of making most of our requirements work in order to complete sprint 3 in appropriate timing.
 
+March 30 - Worked on admin functionalities. We met to discuss what all was needed for the admin to work properly and assessed what features we needed to finish first. We agreed to mostly work on user functionalities and the permission each type of user has.
+
 April 4 - Showed the current features of the website and started writing test cases for the features of it. Received feedback from the TA.
+
+April 10 - Worked on adding test cases for the requirements and discussed what each of us had completed at that time. We also talked about any issues or difficulties we were having.
+
+April 11 - Worked on implementing CircleCi in lab and received advice from the TA on how to make it work properly. Added some more test cases.
+
+April 18 - Showed TA what we had completed for Sprint 3. Took notes of what we needed to fix for Sprint 4. We also made a list of things that need to be completed for Sprint 4.

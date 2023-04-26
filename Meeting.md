@@ -33,3 +33,5 @@ April 10 - Worked on adding test cases for the requirements and discussed what e
 April 11 - Worked on implementing CircleCi in lab and received advice from the TA on how to make it work properly. Added some more test cases.
 
 April 18 - Showed TA what we had completed for Sprint 3. Took notes of what we needed to fix for Sprint 4. We also made a list of things that need to be completed for Sprint 4.
+
+April 25 - Me-ting minutes, listen to overall goals for sprint 4 and asked questions about a few features on website in lab. We presented our website in class today and showed all of the features of it. 
